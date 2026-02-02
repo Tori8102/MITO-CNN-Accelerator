@@ -1,54 +1,26 @@
 *Ho Chi Minh City University of Technology - Vietnam National University, Ho Chi Minh City*
 
-*Học kì 221 - Năm học 2022-2023*
-# Logic Design Project
+*Semester 241-242-243, 2024-2025*
+# Capstone Project
+
+## _RISC-V Based CNN Acceleration for IoT Edge Applications_
+
 <ul>
-<li>Hội đồng : Đồ án thiết kế luận lí 6</li>
-<li>Giảng viên hướng dẫn : ThS. Đoàn Minh Vững </li>
-<li>Thư kí hội đồng: Huỳnh Hoàng Kha</li>
+<li>Supervising lecturer 1: Assoc. Prof., PhD. Tran Ngoc Thinh</li>
+<li>Supervising lecturer 2: M.Eng. Huynh Phuc Nghi</li>
 </ul>
 
-## Sinh viên thực hiện:
+## List of participating students
 | Name | ID |
 | :---- | :----: |
-| Nguyễn Ngọc Trí | 2012286 |
+| Nguyen Ngoc Tri | 2012286 |
+| Do Thanh Minh | 2011610 |
 
-## File github:
-Folder STM32: Chứa code để nạp vào vi mạch tích hợp vi điều khiển STM32F103RB. <br>
-Cấu trúc các file source code:
-| File | Chức năng |
-| :---- | :---- | 
-| button.h và button.c | Cấu trúc thực hiện chức năng nút nhấn |
-| software_timer.h và software_timer.c | Cấu trúc thực hiện chức năng quản lí thời gian các task timer |
-| lcd1602.h và lcd1602.c | Cấu trúc lập trình Led LCD 1602 |
-| rtc.h và rtc.c | Cấu trúc lập trình xử lí dữ liệu thời gian thực |
-| global.h và global.c | Chứa danh sách các cấu trúc, các biến, các trạng thái |
-| fsm_clock.h và fsm_clock.c | Lập trình máy trạng thái thực hiện các tính năng của đồng hồ |
-| main.h và main.c | File chạy chương trình chính |
+## About
+This research aims to optimize Convolutional Neural Networks (CNNs) on RISC-V-based edge devices to enhance the performance of machine learning applications within IoT networks. Given the significant challenge of balancing processing speed acceleration with the inherent flexibility of edge devices, this study introduces the theoretical foundations of RISC-V and Deep Learning, specifically the CNN model.
 
-## Cấu hình STM32F103RB:
-*RCC*: HSE và LSE ở chế độ Crystal / Ceramic Resonator. Sử dụng thạch anh ngoại HSE 62.5 kHZ. <br>
-*Tần số*: 64 MHz. <br>
-*Time tick cycle*: 10ms. <br>
-*SYS*: Serial Wire. <br>
-*RTC*: Activate Clock Source và Activate Calendar. <br>
-*TIM2*: Prescaler - 63999, Counter Period - 9. <br>
-*TIM3*: Prescaler - 639, Counter Period - 99. <br>
+Based on an extensive literature review—including surveys of RISC-V cores, SoC platforms, and available FPGA boards for RISC-V implementation—we have selected the Microblaze V IP soft core to be implemented on the Arty A7 FPGA board. This hardware configuration features robust technical specifications, including a 5-stage in-order pipeline architecture, support for RV32IMAFC extensions, an operating frequency of 300MHz, and a performance of approximately 1.5 DMIPS/MHz. We propose a system integrated with a custom accelerator module designed to support CNN computations, named the **MITO AI MicroblazeV**.
 
-*Sơ đồ các chân*:
-| Chân | Loại chân | Tên chân | Chức năng |
-| :---- | :----: | :----: | :---- |
-| PA6 | TIM3_CH1 | | Config signal buzzer |
-| PC5 | Output | | D4-LCD |
-| PC6 | Output | | D5-LCD |
-| PC8 | Output | | D6-LCD |
-| PC9 | Output | | D7-LCD |
-| PB8 | Output | | EN-LCD |
-| PB9 | Output | | RS-LCD |
-| PC7 | Input - Pullup | MODE | Mode |
-| PA9 | Input - Pullup | START_UP | Start (Mode 2) or Up (Mode 3) |
-| PA8 | Input - Pullup | STOP_DOWN | Stop (Mode 2) or Down (Mode 3) |
-| PB10 | Input - Pullup | SAVE_SET | Save (Mode 2) or Set (Mode 3) |
-| PB4 | Input - Pullup | CLEAR | Clear buzzer, clear value |
-| PB5 | Input - Pullup | MEMCALL | Memcall (Mode 2) |
+Our implementation involved integrating the self-designed accelerator module onto the Arty A7-100T board, verifying the Microblaze V operations, and training a simplified CNN model using the TensorFlow framework. We employed quantization techniques to reduce data size to **8-bit**. Subsequently, a Processing System was designed to evaluate the trained model in two scenarios: a standard SoC versus the SoC integrated with our accelerator. The system deployed on the **Arty A7-100T** board demonstrated minimal error rates and low hardware resource consumption. Notably, the computation speed increased by **676–787** times for the sequential Convolutional + Max Pooling layers and **413–415** times for the Fully Connected layers.
 
+The current system has not yet been tested with diverse and more complex datasets, particularly those involving 3D image dimensions. Consequently, it has not addressed complex image processing scenarios that require advanced techniques such as image cropping or sophisticated layer computation scheduling.
