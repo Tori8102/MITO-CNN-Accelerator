@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="impl_1" LaunchPart="xc7a100tcsg324-1" LaunchTime="1735061242">
+  <File Type="PA-TCL" Name="mito_accelerator_wrapper.tcl"/>
+  <File Type="REPORTS-TCL" Name="mito_accelerator_wrapper_reports.tcl"/>
+  <File Type="INIT-TIMING" Name="mito_accelerator_wrapper_timing_summary_init.rpt"/>
+  <File Type="OPT-DCP" Name="mito_accelerator_wrapper_opt.dcp"/>
+  <File Type="OPT-DRC" Name="mito_accelerator_wrapper_drc_opted.rpt"/>
+  <File Type="OPT-METHODOLOGY-DRC" Name="mito_accelerator_wrapper_methodology_drc_opted.rpt"/>
+  <File Type="OPT-HWDEF" Name="mito_accelerator_wrapper.hwdef"/>
+  <File Type="OPT-TIMING" Name="mito_accelerator_wrapper_timing_summary_opted.rpt"/>
+  <File Type="OPT-RQA-PB" Name="mito_accelerator_wrapper_rqa_opted.pb"/>
+  <File Type="PWROPT-DCP" Name="mito_accelerator_wrapper_pwropt.dcp"/>
+  <File Type="PWROPT-DRC" Name="mito_accelerator_wrapper_drc_pwropted.rpt"/>
+  <File Type="PWROPT-TIMING" Name="mito_accelerator_wrapper_timing_summary_pwropted.rpt"/>
+  <File Type="PLACE-DCP" Name="mito_accelerator_wrapper_placed.dcp"/>
+  <File Type="PLACE-IO" Name="mito_accelerator_wrapper_io_placed.rpt"/>
+  <File Type="PLACE-CLK" Name="mito_accelerator_wrapper_clock_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL" Name="mito_accelerator_wrapper_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL-PB" Name="mito_accelerator_wrapper_utilization_placed.pb"/>
+  <File Type="PLACE-CTRL" Name="mito_accelerator_wrapper_control_sets_placed.rpt"/>
+  <File Type="PLACE-SIMILARITY" Name="mito_accelerator_wrapper_incremental_reuse_placed.rpt"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="mito_accelerator_wrapper_incremental_reuse_pre_placed.rpt"/>
+  <File Type="PLACE-TIMING" Name="mito_accelerator_wrapper_timing_summary_placed.rpt"/>
+  <File Type="PLACE-RQA-PB" Name="mito_accelerator_wrapper_rqa_placed.pb"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="mito_accelerator_wrapper_postplace_pwropt.dcp"/>
+  <File Type="POSTPLACE-PWROPT-TIMING" Name="mito_accelerator_wrapper_timing_summary_postplace_pwropted.rpt"/>
+  <File Type="PHYSOPT-DCP" Name="mito_accelerator_wrapper_physopt.dcp"/>
+  <File Type="PHYSOPT-DRC" Name="mito_accelerator_wrapper_drc_physopted.rpt"/>
+  <File Type="PHYSOPT-TIMING" Name="mito_accelerator_wrapper_timing_summary_physopted.rpt"/>
+  <File Type="ROUTE-ERROR-DCP" Name="mito_accelerator_wrapper_routed_error.dcp"/>
+  <File Type="ROUTE-DCP" Name="mito_accelerator_wrapper_routed.dcp"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="mito_accelerator_wrapper_routed_bb.dcp"/>
+  <File Type="ROUTE-DRC" Name="mito_accelerator_wrapper_drc_routed.rpt"/>
+  <File Type="ROUTE-DRC-PB" Name="mito_accelerator_wrapper_drc_routed.pb"/>
+  <File Type="ROUTE-DRC-RPX" Name="mito_accelerator_wrapper_drc_routed.rpx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC" Name="mito_accelerator_wrapper_methodology_drc_routed.rpt"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="mito_accelerator_wrapper_methodology_drc_routed.rpx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="mito_accelerator_wrapper_methodology_drc_routed.pb"/>
+  <File Type="ROUTE-PWR" Name="mito_accelerator_wrapper_power_routed.rpt"/>
+  <File Type="ROUTE-PWR-SUM" Name="mito_accelerator_wrapper_power_summary_routed.pb"/>
+  <File Type="ROUTE-PWR-RPX" Name="mito_accelerator_wrapper_power_routed.rpx"/>
+  <File Type="ROUTE-STATUS" Name="mito_accelerator_wrapper_route_status.rpt"/>
+  <File Type="ROUTE-STATUS-PB" Name="mito_accelerator_wrapper_route_status.pb"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="mito_accelerator_wrapper_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-TIMING-PB" Name="mito_accelerator_wrapper_timing_summary_routed.pb"/>
+  <File Type="ROUTE-TIMING-RPX" Name="mito_accelerator_wrapper_timing_summary_routed.rpx"/>
+  <File Type="ROUTE-SIMILARITY" Name="mito_accelerator_wrapper_incremental_reuse_routed.rpt"/>
+  <File Type="ROUTE-CLK" Name="mito_accelerator_wrapper_clock_utilization_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW" Name="mito_accelerator_wrapper_bus_skew_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW-PB" Name="mito_accelerator_wrapper_bus_skew_routed.pb"/>
+  <File Type="ROUTE-BUS-SKEW-RPX" Name="mito_accelerator_wrapper_bus_skew_routed.rpx"/>
+  <File Type="ROUTE-RQS-PB" Name="mito_accelerator_wrapper_rqs_routed.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="mito_accelerator_wrapper_postroute_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="mito_accelerator_wrapper_postroute_physopt_bb.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="mito_accelerator_wrapper_timing_summary_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-PB" Name="mito_accelerator_wrapper_timing_summary_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-RPX" Name="mito_accelerator_wrapper_timing_summary_postroute_physopted.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW" Name="mito_accelerator_wrapper_bus_skew_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-PB" Name="mito_accelerator_wrapper_bus_skew_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-RPX" Name="mito_accelerator_wrapper_bus_skew_postroute_physopted.rpx"/>
+  <File Type="BG-BIT" Name="mito_accelerator_wrapper.bit"/>
+  <File Type="BG-BIN" Name="mito_accelerator_wrapper.bin"/>
+  <File Type="BITSTR-MSK" Name="mito_accelerator_wrapper.msk"/>
+  <File Type="BITSTR-RBT" Name="mito_accelerator_wrapper.rbt"/>
+  <File Type="BITSTR-NKY" Name="mito_accelerator_wrapper.nky"/>
+  <File Type="BITSTR-BMM" Name="mito_accelerator_wrapper_bd.bmm"/>
+  <File Type="BITSTR-MMI" Name="mito_accelerator_wrapper.mmi"/>
+  <File Type="PDI-FILE" Name="mito_accelerator_wrapper.pdi"/>
+  <File Type="BOOT-PDI-FILE" Name="mito_accelerator_wrapper_boot.pdi"/>
+  <File Type="PL-PDI-FILE" Name="mito_accelerator_wrapper_pld.pdi"/>
+  <File Type="RCFI_FILE" Name="mito_accelerator_wrapper.rcfi"/>
+  <File Type="CFI_FILE" Name="mito_accelerator_wrapper.cfi"/>
+  <File Type="RNPI_FILE" Name="mito_accelerator_wrapper.rnpi"/>
+  <File Type="NPI_FILE" Name="mito_accelerator_wrapper.npi"/>
+  <File Type="RBD_FILE" Name="mito_accelerator_wrapper.rbd"/>
+  <File Type="BITSTR-LTX" Name="debug_nets.ltx"/>
+  <File Type="BITSTR-LTX" Name="mito_accelerator_wrapper.ltx"/>
+  <File Type="BITSTR-SYSDEF" Name="mito_accelerator_wrapper.sysdef"/>
+  <File Type="BG-BGN" Name="mito_accelerator_wrapper.bgn"/>
+  <File Type="BG-DRC" Name="mito_accelerator_wrapper.drc"/>
+  <File Type="RDI-RDI" Name="mito_accelerator_wrapper.vdi"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <File Type="ROUTE-RQS" Name="mito_accelerator_wrapper_routed.rqs"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS" Name="mito_accelerator_wrapper_postroute_physopted.rqs"/>
+  <File Type="ROUTE-RQS-RPT" Name="route_report_qor_suggestions_0.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS-RPT" Name="postroute_physopt_report_qor_suggestions_0.rpt"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PPRDIR/mito_accelerator_wrapper_1_0/hdl/mito_accelerator_wrapper_slave_lite_v1_0_S00_AXI.v">
+      <FileInfo>
+        <Attr Name="Library" Val=""/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/mito_accelerator_wrapper_1_0/src/mito_accelerator_top.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/mito_accelerator_wrapper_1_0/src/mito_bram_memory.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/mito_accelerator_wrapper_1_0/src/mito_controller.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/mito_accelerator_wrapper_1_0/src/mito_main_buffer.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/mito_accelerator_wrapper_1_0/src/mito_max_pooling.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/mito_accelerator_wrapper_1_0/src/mito_ofm_buffer.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/mito_accelerator_wrapper_1_0/src/mito_pn_matrix.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/mito_accelerator_wrapper_1_0/src/mito_quantization_activation.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/mito_accelerator_wrapper_1_0/hdl/mito_accelerator_wrapper.v">
+      <FileInfo>
+        <Attr Name="Library" Val=""/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/mito_accelerator_wrapper_1_0/component.xml">
+      <FileInfo SFType="IPXACT"/>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="mito_accelerator_wrapper"/>
+      <Option Name="TopRTLFile" Val="$PPRDIR/mito_accelerator_wrapper_1_0/hdl/mito_accelerator_wrapper.v"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PSRCDIR/constrs_1/new/Arty_A7_board.xdc">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1" RelGenDir="$PGENDIR/utils_1">
+    <Filter Type="Utils"/>
+    <File Path="$PSRCDIR/utils_1/imports/synth_1/mito_accelerator_wrapper.dcp">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedInSteps" Val="synth_1"/>
+        <Attr Name="AutoDcp" Val="1"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2024"/>
+    <Step Id="init_design"/>
+    <Step Id="opt_design"/>
+    <Step Id="power_opt_design"/>
+    <Step Id="place_design"/>
+    <Step Id="post_place_power_opt_design"/>
+    <Step Id="phys_opt_design"/>
+    <Step Id="route_design"/>
+    <Step Id="post_route_phys_opt_design"/>
+    <Step Id="write_bitstream"/>
+  </Strategy>
+</GenRun>

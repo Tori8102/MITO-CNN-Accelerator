@@ -1,0 +1,693 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Wed Dec 25 00:27:26 2024
+# Process ID         : 1628
+# Current directory  : D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/edit_mito_accelerator_wrapper_v1_0.runs/synth_1
+# Command line       : vivado.exe -log mito_accelerator_wrapper.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source mito_accelerator_wrapper.tcl
+# Log file           : D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/edit_mito_accelerator_wrapper_v1_0.runs/synth_1/mito_accelerator_wrapper.vds
+# Journal file       : D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/edit_mito_accelerator_wrapper_v1_0.runs/synth_1\vivado.jou
+# Running On         : DESKTOP-4C0B8LJ
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26100
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i7-12700H
+# CPU Frequency      : 2688 MHz
+# CPU Physical cores : 14
+# CPU Logical cores  : 20
+# Host memory        : 34029 MB
+# Swap memory        : 2415 MB
+# Total Virtual      : 36445 MB
+# Available Virtual  : 5589 MB
+#-----------------------------------------------------------
+source mito_accelerator_wrapper.tcl -notrace
+create_project: Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 642.152 ; gain = 202.703
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'd:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0'.
+WARNING: [IP_Flow 19-2248] Failed to load user IP repository 'd:/Workspace/CE Project/Accelerator/Mito_Accelerator/mito_accelerator_wrapper_1_0'; Can't find the specified path.
+If this directory should no longer be in your list of user repositories, go to the IP Settings dialog and remove it.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Programs/Xilinx/Vivado/2024.2/data/ip'.
+WARNING: [IP_Flow 19-4995] The host OS only allows 260 characters in a normal path. The IP cache path is more than 80 characters. If you experience issues with IP caching, please consider changing the IP cache to a location with a shorter path. Alternately consider using the OS subst command to map part of the path to a drive letter. 
+Current IP cache path is d:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/edit_mito_accelerator_wrapper_v1_0.cache/ip 
+Command: read_checkpoint -auto_incremental -incremental {D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/edit_mito_accelerator_wrapper_v1_0.srcs/utils_1/imports/synth_1/mito_accelerator_wrapper.dcp}
+INFO: [Vivado 12-5825] Read reference checkpoint from D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/edit_mito_accelerator_wrapper_v1_0.srcs/utils_1/imports/synth_1/mito_accelerator_wrapper.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top mito_accelerator_wrapper -part xc7a100tcsg324-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 19968
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:08 . Memory (MB): peak = 1325.352 ; gain = 469.691
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'mito_accelerator_wrapper' [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/hdl/mito_accelerator_wrapper.v:4]
+INFO: [Synth 8-6157] synthesizing module 'mito_accelerator_wrapper_slave_lite_v1_0_S00_AXI' [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/hdl/mito_accelerator_wrapper_slave_lite_v1_0_S00_AXI.v:4]
+	Parameter C_S_AXI_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_S_AXI_ADDR_WIDTH bound to: 6 - type: integer 
+INFO: [Synth 8-155] case statement is not full and has no default [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/hdl/mito_accelerator_wrapper_slave_lite_v1_0_S00_AXI.v:188]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/hdl/mito_accelerator_wrapper_slave_lite_v1_0_S00_AXI.v:414]
+INFO: [Synth 8-6157] synthesizing module 'mito_accelerator_top' [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_accelerator_top.sv:34]
+INFO: [Synth 8-6157] synthesizing module 'mito_controller' [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_controller.sv:25]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_controller.sv:930]
+INFO: [Synth 8-6155] done synthesizing module 'mito_controller' (0#1) [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_controller.sv:25]
+INFO: [Synth 8-6157] synthesizing module 'mito_main_buffer' [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_main_buffer.sv:25]
+INFO: [Synth 8-6157] synthesizing module 'mito_ifm_buffer' [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_main_buffer.sv:159]
+INFO: [Synth 8-6157] synthesizing module 'bram_memory_ifm' [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_bram_memory.sv:25]
+INFO: [Synth 8-6155] done synthesizing module 'bram_memory_ifm' (0#1) [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_bram_memory.sv:25]
+INFO: [Synth 8-6155] done synthesizing module 'mito_ifm_buffer' (0#1) [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_main_buffer.sv:159]
+INFO: [Synth 8-6157] synthesizing module 'mito_wgt_buffer' [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_main_buffer.sv:324]
+INFO: [Synth 8-6157] synthesizing module 'bram_memory_wgt' [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_bram_memory.sv:71]
+INFO: [Synth 8-6155] done synthesizing module 'bram_memory_wgt' (0#1) [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_bram_memory.sv:71]
+INFO: [Synth 8-6155] done synthesizing module 'mito_wgt_buffer' (0#1) [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_main_buffer.sv:324]
+INFO: [Synth 8-6157] synthesizing module 'mito_bias_buffer' [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_main_buffer.sv:490]
+INFO: [Synth 8-6157] synthesizing module 'bram_memory_bias' [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_bram_memory.sv:118]
+INFO: [Synth 8-6155] done synthesizing module 'bram_memory_bias' (0#1) [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_bram_memory.sv:118]
+INFO: [Synth 8-6155] done synthesizing module 'mito_bias_buffer' (0#1) [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_main_buffer.sv:490]
+INFO: [Synth 8-6157] synthesizing module 'mito_quantization_buffer' [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_main_buffer.sv:655]
+INFO: [Synth 8-6157] synthesizing module 'bram_memory_quantization' [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_bram_memory.sv:165]
+INFO: [Synth 8-6155] done synthesizing module 'bram_memory_quantization' (0#1) [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_bram_memory.sv:165]
+INFO: [Synth 8-6155] done synthesizing module 'mito_quantization_buffer' (0#1) [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_main_buffer.sv:655]
+INFO: [Synth 8-6155] done synthesizing module 'mito_main_buffer' (0#1) [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_main_buffer.sv:25]
+INFO: [Synth 8-6157] synthesizing module 'mito_pn_matrix' [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_pn_matrix.sv:30]
+INFO: [Synth 8-6157] synthesizing module 'mito_pn_arr' [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_pn_matrix.sv:796]
+INFO: [Synth 8-6157] synthesizing module 'mito_pn_unit' [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_pn_matrix.sv:1056]
+INFO: [Synth 8-6157] synthesizing module 'mito_pn_radix_4' [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_pn_matrix.sv:1138]
+INFO: [Synth 8-6157] synthesizing module 'mito_radix_4_decoder_8' [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_pn_matrix.sv:1269]
+INFO: [Synth 8-226] default block is never used [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_pn_matrix.sv:1316]
+INFO: [Synth 8-6155] done synthesizing module 'mito_radix_4_decoder_8' (0#1) [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_pn_matrix.sv:1269]
+INFO: [Synth 8-226] default block is never used [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_pn_matrix.sv:1206]
+INFO: [Synth 8-6155] done synthesizing module 'mito_pn_radix_4' (0#1) [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_pn_matrix.sv:1138]
+INFO: [Synth 8-6157] synthesizing module 'mito_adder_tree' [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_pn_matrix.sv:1349]
+INFO: [Synth 8-6155] done synthesizing module 'mito_adder_tree' (0#1) [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_pn_matrix.sv:1349]
+INFO: [Synth 8-6155] done synthesizing module 'mito_pn_unit' (0#1) [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_pn_matrix.sv:1056]
+INFO: [Synth 8-6155] done synthesizing module 'mito_pn_arr' (0#1) [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_pn_matrix.sv:796]
+INFO: [Synth 8-6157] synthesizing module 'mito_accumulate_3d' [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_pn_matrix.sv:863]
+INFO: [Synth 8-6155] done synthesizing module 'mito_accumulate_3d' (0#1) [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_pn_matrix.sv:863]
+INFO: [Synth 8-6155] done synthesizing module 'mito_pn_matrix' (0#1) [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_pn_matrix.sv:30]
+INFO: [Synth 8-6157] synthesizing module 'mito_quantization_activation_arr' [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_quantization_activation.sv:29]
+INFO: [Synth 8-6157] synthesizing module 'mito_quantization_unit' [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_quantization_activation.sv:170]
+INFO: [Synth 8-6157] synthesizing module 'mito_radix_4_decoder_32' [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_quantization_activation.sv:484]
+INFO: [Synth 8-226] default block is never used [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_quantization_activation.sv:513]
+INFO: [Synth 8-6155] done synthesizing module 'mito_radix_4_decoder_32' (0#1) [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_quantization_activation.sv:484]
+INFO: [Synth 8-226] default block is never used [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_quantization_activation.sv:287]
+INFO: [Synth 8-6155] done synthesizing module 'mito_quantization_unit' (0#1) [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_quantization_activation.sv:170]
+INFO: [Synth 8-6157] synthesizing module 'mito_activation_unit' [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_quantization_activation.sv:413]
+INFO: [Synth 8-6155] done synthesizing module 'mito_activation_unit' (0#1) [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_quantization_activation.sv:413]
+INFO: [Synth 8-6155] done synthesizing module 'mito_quantization_activation_arr' (0#1) [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_quantization_activation.sv:29]
+INFO: [Synth 8-6157] synthesizing module 'mito_max_pooling' [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_max_pooling.sv:25]
+INFO: [Synth 8-6157] synthesizing module 'bram_memory_pooling' [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_bram_memory.sv:212]
+INFO: [Synth 8-6155] done synthesizing module 'bram_memory_pooling' (0#1) [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_bram_memory.sv:212]
+INFO: [Synth 8-6155] done synthesizing module 'mito_max_pooling' (0#1) [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_max_pooling.sv:25]
+INFO: [Synth 8-6157] synthesizing module 'mito_ofm_buffer' [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_ofm_buffer.sv:25]
+INFO: [Synth 8-6157] synthesizing module 'bram_memory_ofm' [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_bram_memory.sv:259]
+INFO: [Synth 8-6155] done synthesizing module 'bram_memory_ofm' (0#1) [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_bram_memory.sv:259]
+INFO: [Synth 8-6155] done synthesizing module 'mito_ofm_buffer' (0#1) [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_ofm_buffer.sv:25]
+INFO: [Synth 8-6155] done synthesizing module 'mito_accelerator_top' (0#1) [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_accelerator_top.sv:34]
+INFO: [Synth 8-6155] done synthesizing module 'mito_accelerator_wrapper_slave_lite_v1_0_S00_AXI' (0#1) [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/hdl/mito_accelerator_wrapper_slave_lite_v1_0_S00_AXI.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'mito_accelerator_wrapper' (0#1) [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/hdl/mito_accelerator_wrapper.v:4]
+WARNING: [Synth 8-3936] Found unconnected internal register 'output_temp_reg' and it is trimmed from '32' to '8' bits. [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_quantization_activation.sv:247]
+WARNING: [Synth 8-7129] Port input_ifm[31] in module mito_pn_matrix is either unconnected or has no load
+WARNING: [Synth 8-7129] Port input_ifm[30] in module mito_pn_matrix is either unconnected or has no load
+WARNING: [Synth 8-7129] Port input_ifm[29] in module mito_pn_matrix is either unconnected or has no load
+WARNING: [Synth 8-7129] Port input_ifm[28] in module mito_pn_matrix is either unconnected or has no load
+WARNING: [Synth 8-7129] Port input_ifm[27] in module mito_pn_matrix is either unconnected or has no load
+WARNING: [Synth 8-7129] Port input_ifm[26] in module mito_pn_matrix is either unconnected or has no load
+WARNING: [Synth 8-7129] Port input_ifm[25] in module mito_pn_matrix is either unconnected or has no load
+WARNING: [Synth 8-7129] Port input_ifm[24] in module mito_pn_matrix is either unconnected or has no load
+WARNING: [Synth 8-7129] Port input_wgt[31] in module mito_pn_matrix is either unconnected or has no load
+WARNING: [Synth 8-7129] Port input_wgt[30] in module mito_pn_matrix is either unconnected or has no load
+WARNING: [Synth 8-7129] Port input_wgt[29] in module mito_pn_matrix is either unconnected or has no load
+WARNING: [Synth 8-7129] Port input_wgt[28] in module mito_pn_matrix is either unconnected or has no load
+WARNING: [Synth 8-7129] Port input_wgt[27] in module mito_pn_matrix is either unconnected or has no load
+WARNING: [Synth 8-7129] Port input_wgt[26] in module mito_pn_matrix is either unconnected or has no load
+WARNING: [Synth 8-7129] Port input_wgt[25] in module mito_pn_matrix is either unconnected or has no load
+WARNING: [Synth 8-7129] Port input_wgt[24] in module mito_pn_matrix is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_layer[23] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_layer[22] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_layer[21] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_layer[20] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_layer[19] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_layer[18] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_layer[17] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_layer[16] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_pooling[23] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_pooling[22] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_pooling[21] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_pooling[20] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_pooling[19] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_pooling[18] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_pooling[17] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_pooling[16] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_pooling[7] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_pooling[6] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_pooling[5] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_pooling[4] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_pooling[3] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_pooling[2] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_pooling[1] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_pooling[0] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_ofm[31] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_ofm[30] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_ofm[29] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_ofm[28] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_ofm[27] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_ofm[26] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_ofm[25] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_ofm[24] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_ofm[23] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_ofm[22] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_ofm[21] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_ofm[20] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_ofm[19] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_ofm[18] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_ofm[17] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_ofm[16] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_quantization_zero_point[31] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_quantization_zero_point[30] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_quantization_zero_point[29] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_quantization_zero_point[28] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_quantization_zero_point[27] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_quantization_zero_point[26] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_quantization_zero_point[25] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_quantization_zero_point[24] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_quantization_zero_point[15] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_quantization_zero_point[14] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_quantization_zero_point[13] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_quantization_zero_point[12] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_quantization_zero_point[11] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_quantization_zero_point[10] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_quantization_zero_point[9] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction_quantization_zero_point[8] in module mito_accelerator_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_AWPROT[2] in module mito_accelerator_wrapper_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_AWPROT[1] in module mito_accelerator_wrapper_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_AWPROT[0] in module mito_accelerator_wrapper_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_ARPROT[2] in module mito_accelerator_wrapper_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_ARPROT[1] in module mito_accelerator_wrapper_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_ARPROT[0] in module mito_accelerator_wrapper_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:13 ; elapsed = 00:00:15 . Memory (MB): peak = 1711.328 ; gain = 855.668
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:13 ; elapsed = 00:00:16 . Memory (MB): peak = 1711.328 ; gain = 855.668
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:13 ; elapsed = 00:00:16 . Memory (MB): peak = 1711.328 ; gain = 855.668
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.514 . Memory (MB): peak = 1711.328 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/edit_mito_accelerator_wrapper_v1_0.srcs/constrs_1/new/Arty_A7_board.xdc]
+Finished Parsing XDC File [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/edit_mito_accelerator_wrapper_v1_0.srcs/constrs_1/new/Arty_A7_board.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 1814.059 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.237 . Memory (MB): peak = 1814.059 ; gain = 0.000
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:33 ; elapsed = 00:00:38 . Memory (MB): peak = 1814.059 ; gain = 958.398
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:33 ; elapsed = 00:00:38 . Memory (MB): peak = 1814.059 ; gain = 958.398
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:33 ; elapsed = 00:00:38 . Memory (MB): peak = 1814.059 ; gain = 958.398
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'current_rdata_state_reg' in module 'mito_controller'
+INFO: [Synth 8-802] inferred FSM for state register 'current_compute_state_reg' in module 'mito_controller'
+INFO: [Synth 8-802] inferred FSM for state register 'current_pooling_state_reg' in module 'mito_controller'
+INFO: [Synth 8-802] inferred FSM for state register 'current_wback_state_reg' in module 'mito_controller'
+INFO: [Synth 8-802] inferred FSM for state register 'state_write_reg' in module 'mito_accelerator_wrapper_slave_lite_v1_0_S00_AXI'
+INFO: [Synth 8-802] inferred FSM for state register 'state_read_reg' in module 'mito_accelerator_wrapper_slave_lite_v1_0_S00_AXI'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+*
+           COMPUTE_START |                             0001 |                             0001
+            COMPUTE_WAIT |                             0010 |                             0010
+          COMPUTE_FINISH |                             1000 |                             1000
+         COMPUTE_OPERATE |                             0100 |                             0100
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3898] No Re-encoding of one hot register 'current_compute_state_reg' in module 'mito_controller'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+*
+           POOLING_START |                             0001 |                             0001
+            POOLING_WAIT |                             0010 |                             0010
+    POOLING_LOAD_OPERATE |                             0100 |                             0100
+          POOLING_FINISH |                             1000 |                             1000
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3898] No Re-encoding of one hot register 'current_pooling_state_reg' in module 'mito_controller'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+*
+             RDATA_START |                        000000001 |                        000000001
+         RDATA_BIAS_READ |                        000000010 |                        000000010
+         RDATA_BIAS_LOAD |                        000000100 |                        000000100
+          RDATA_WGT_READ |                        000001000 |                        000001000
+          RDATA_WGT_LOAD |                        000010000 |                        000010000
+          RDATA_IFM_READ |                        000100000 |                        000100000
+          RDATA_IFM_LOAD |                        001000000 |                        001000000
+              RDATA_WAIT |                        010000000 |                        010000000
+            RDATA_FINISH |                        100000000 |                        100000000
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3898] No Re-encoding of one hot register 'current_rdata_state_reg' in module 'mito_controller'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+*
+             WBACK_START |                            00001 |                            00001
+              WBACK_WAIT |                            00010 |                            00010
+              WBACK_LOAD |                            00100 |                            00100
+             WBACK_WRITE |                            01000 |                            01000
+            WBACK_FINISH |                            10000 |                            10000
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3898] No Re-encoding of one hot register 'current_wback_state_reg' in module 'mito_controller'
+WARNING: [Synth 8-327] inferring latch for variable 'compute_quantization_flag_reg' [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_controller.sv:969]
+WARNING: [Synth 8-327] inferring latch for variable 'scan_ifm_done_reg' [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_controller.sv:313]
+WARNING: [Synth 8-327] inferring latch for variable 'load_data_pn_wgt_flag_reg' [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_controller.sv:965]
+WARNING: [Synth 8-327] inferring latch for variable 'load_data_pn_bias_flag_reg' [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_controller.sv:966]
+WARNING: [Synth 8-327] inferring latch for variable 'read_bias_done_flag_reg' [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_controller.sv:971]
+WARNING: [Synth 8-327] inferring latch for variable 'shift_mode_reg' [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_controller.sv:314]
+WARNING: [Synth 8-327] inferring latch for variable 'load_data_pn_ifm_flag_reg' [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_controller.sv:964]
+WARNING: [Synth 8-327] inferring latch for variable 'read_ifm_done_flag_reg' [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_controller.sv:973]
+WARNING: [Synth 8-327] inferring latch for variable 'read_wgt_done_flag_reg' [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_controller.sv:972]
+WARNING: [Synth 8-327] inferring latch for variable 'compute_mac_flag_reg' [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_controller.sv:968]
+WARNING: [Synth 8-327] inferring latch for variable 'convolutional_counter_x_reg' [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_controller.sv:309]
+WARNING: [Synth 8-327] inferring latch for variable 'convolutional_counter_y_reg' [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_controller.sv:309]
+WARNING: [Synth 8-327] inferring latch for variable 'compute_activate_flag_reg' [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_controller.sv:970]
+WARNING: [Synth 8-327] inferring latch for variable 'reading_type_reg' [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_controller.sv:623]
+WARNING: [Synth 8-327] inferring latch for variable 'read_per_type_done_reg' [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_controller.sv:613]
+WARNING: [Synth 8-327] inferring latch for variable 'ready_load_data_bias_flag_reg' [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_controller.sv:618]
+WARNING: [Synth 8-327] inferring latch for variable 'write_back_load_data_flag_reg' [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_controller.sv:1239]
+WARNING: [Synth 8-327] inferring latch for variable 'write_back_write_data_flag_reg' [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_controller.sv:1240]
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    Idle |                               00 |                               00
+                   Waddr |                               01 |                               10
+                   Wdata |                               10 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_write_reg' using encoding 'sequential' in module 'mito_accelerator_wrapper_slave_lite_v1_0_S00_AXI'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    Idle |                               00 |                               00
+                   Raddr |                               01 |                               10
+                   Rdata |                               10 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_read_reg' using encoding 'sequential' in module 'mito_accelerator_wrapper_slave_lite_v1_0_S00_AXI'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:51 ; elapsed = 00:01:00 . Memory (MB): peak = 1814.059 ; gain = 958.398
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   48 Bit       Adders := 18    
+	   2 Input   34 Bit       Adders := 15    
+	   2 Input   33 Bit       Adders := 18    
+	   2 Input   32 Bit       Adders := 114   
+	   2 Input   20 Bit       Adders := 9     
+	   2 Input   19 Bit       Adders := 18    
+	   2 Input   18 Bit       Adders := 36    
+	   3 Input   18 Bit       Adders := 3     
+	   3 Input   17 Bit       Adders := 1     
+	   2 Input   17 Bit       Adders := 1     
+	   2 Input   16 Bit       Adders := 83    
+	   3 Input   16 Bit       Adders := 2     
+	   2 Input   13 Bit       Adders := 2     
+	   2 Input   10 Bit       Adders := 81    
+	   2 Input    9 Bit       Adders := 2     
+	   2 Input    8 Bit       Adders := 21    
+	   3 Input    8 Bit       Adders := 9     
+	   2 Input    7 Bit       Adders := 5     
+	   2 Input    5 Bit       Adders := 4     
+	   3 Input    5 Bit       Adders := 1     
+	   2 Input    4 Bit       Adders := 5     
+	   2 Input    3 Bit       Adders := 12    
+	   2 Input    2 Bit       Adders := 103   
++---Registers : 
+	               48 Bit    Registers := 9     
+	               34 Bit    Registers := 17    
+	               33 Bit    Registers := 18    
+	               32 Bit    Registers := 97    
+	               20 Bit    Registers := 9     
+	               19 Bit    Registers := 18    
+	               18 Bit    Registers := 36    
+	               16 Bit    Registers := 92    
+	               12 Bit    Registers := 1     
+	               10 Bit    Registers := 81    
+	                8 Bit    Registers := 466   
+	                7 Bit    Registers := 3     
+	                6 Bit    Registers := 2     
+	                5 Bit    Registers := 2     
+	                4 Bit    Registers := 10    
+	                3 Bit    Registers := 101   
+	                2 Bit    Registers := 100   
+	                1 Bit    Registers := 228   
++---RAMs : 
+	             256K Bit	(8192 X 32 bit)          RAMs := 2     
+	              64K Bit	(8192 X 8 bit)          RAMs := 9     
+	               8K Bit	(256 X 32 bit)          RAMs := 3     
++---Muxes : 
+	   2 Input   48 Bit        Muxes := 18    
+	   2 Input   34 Bit        Muxes := 7     
+	   2 Input   32 Bit        Muxes := 84    
+	   3 Input   32 Bit        Muxes := 13    
+	  13 Input   32 Bit        Muxes := 12    
+	   2 Input   16 Bit        Muxes := 164   
+	 257 Input   16 Bit        Muxes := 2     
+	   3 Input    9 Bit        Muxes := 2     
+	  10 Input    9 Bit        Muxes := 3     
+	   2 Input    9 Bit        Muxes := 2     
+	   2 Input    8 Bit        Muxes := 1254  
+	   4 Input    8 Bit        Muxes := 9     
+	   3 Input    8 Bit        Muxes := 91    
+	   2 Input    7 Bit        Muxes := 14    
+	   4 Input    6 Bit        Muxes := 2     
+	   2 Input    6 Bit        Muxes := 3     
+	   2 Input    5 Bit        Muxes := 14    
+	   4 Input    5 Bit        Muxes := 2     
+	   3 Input    5 Bit        Muxes := 1     
+	   6 Input    5 Bit        Muxes := 2     
+	   2 Input    4 Bit        Muxes := 25    
+	   6 Input    4 Bit        Muxes := 1     
+	   5 Input    4 Bit        Muxes := 6     
+	   4 Input    4 Bit        Muxes := 1     
+	   3 Input    4 Bit        Muxes := 5     
+	   4 Input    3 Bit        Muxes := 81    
+	   2 Input    3 Bit        Muxes := 128   
+	   2 Input    2 Bit        Muxes := 232   
+	  10 Input    2 Bit        Muxes := 3     
+	   3 Input    2 Bit        Muxes := 2     
+	   2 Input    1 Bit        Muxes := 1116  
+	   4 Input    1 Bit        Muxes := 8     
+	   3 Input    1 Bit        Muxes := 139   
+	   5 Input    1 Bit        Muxes := 20    
+	  10 Input    1 Bit        Muxes := 8     
+	   6 Input    1 Bit        Muxes := 4     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+DSP Report: Generating DSP dimension_2nd_in_pooling_reg, operation Mode is: (A*B+1)'.
+DSP Report: register dimension_2nd_in_pooling_reg is absorbed into DSP dimension_2nd_in_pooling_reg.
+DSP Report: operator dimension_2nd_in_pooling0 is absorbed into DSP dimension_2nd_in_pooling_reg.
+DSP Report: operator dimension_2nd_in_pooling1 is absorbed into DSP dimension_2nd_in_pooling_reg.
+DSP Report: Generating DSP dimension_1st_in_pooling_reg, operation Mode is: (A*B+1)'.
+DSP Report: register dimension_1st_in_pooling_reg is absorbed into DSP dimension_1st_in_pooling_reg.
+DSP Report: operator dimension_1st_in_pooling0 is absorbed into DSP dimension_1st_in_pooling_reg.
+DSP Report: operator dimension_1st_in_pooling1 is absorbed into DSP dimension_1st_in_pooling_reg.
+DSP Report: Generating DSP threshold_wgt_done1, operation Mode is: A*B.
+DSP Report: operator threshold_wgt_done1 is absorbed into DSP threshold_wgt_done1.
+DSP Report: Generating DSP threshold_wgt_done_reg, operation Mode is: (A*B)'.
+DSP Report: register threshold_wgt_done_reg is absorbed into DSP threshold_wgt_done_reg.
+DSP Report: operator threshold_wgt_done0 is absorbed into DSP threshold_wgt_done_reg.
+WARNING: [Synth 8-7129] Port s00_axi_awprot[2] in module mito_accelerator_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s00_axi_awprot[1] in module mito_accelerator_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s00_axi_awprot[0] in module mito_accelerator_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s00_axi_arprot[2] in module mito_accelerator_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s00_axi_arprot[1] in module mito_accelerator_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s00_axi_arprot[0] in module mito_accelerator_wrapper is either unconnected or has no load
+WARNING: [Synth 8-3936] Found unconnected internal register 'mainbuf/quanbuf/bram_qa/bram_data_out_reg' and it is trimmed from '32' to '24' bits. [D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/mito_accelerator_wrapper_1_0/src/mito_bram_memory.sv:201]
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:02:54 ; elapsed = 00:03:22 . Memory (MB): peak = 2043.480 ; gain = 1187.820
+---------------------------------------------------------------------------------
+ Sort Area is mito_accelerator_top__GCB0 dimension_1st_in_pooling_reg_2 : 0 0 : 2009 2009 : Used 1 time 0
+ Sort Area is mito_accelerator_top__GCB0 dimension_2nd_in_pooling_reg_0 : 0 0 : 2009 2009 : Used 1 time 0
+ Sort Area is mito_accelerator_top__GCB0 threshold_wgt_done_reg_5 : 0 0 : 1962 1962 : Used 1 time 0
+ Sort Area is mito_accelerator_top__GCB0 threshold_wgt_done1_3 : 0 0 : 1946 1946 : Used 1 time 0
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Preliminary Mapping Report (see note below)
++----------------------------+-----------------------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name                 | RTL Object                                          | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++----------------------------+-----------------------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|mito_accelerator_wrapper    | mainbuf/ifmbuf/bram_ifm/ifm_memory_reg              | 8 K x 32(READ_FIRST)   | W |   | 8 K x 32(WRITE_FIRST)  |   | R | Port A and B     | 0      | 8      | 
+|mito_accelerator_wrapper    | mainbuf/wgtbuf/bram_wgt/wgt_memory_reg              | 8 K x 32(READ_FIRST)   | W |   | 8 K x 32(WRITE_FIRST)  |   | R | Port A and B     | 0      | 8      | 
+|mito_accelerator_wrapper    | mainbuf/biasbuf/bram_bias/bias_memory_reg           | 256 x 32(READ_FIRST)   | W |   | 256 x 32(WRITE_FIRST)  |   | R | Port A and B     | 1      | 0      | 
+|mito_accelerator_wrapper    | mainbuf/quanbuf/bram_qa/quantization_memory_reg     | 256 x 24(READ_FIRST)   | W |   | 256 x 24(WRITE_FIRST)  |   | R | Port A and B     | 1      | 0      | 
+|mito_accelerator_wrapper    | max_pooling/genblk1[0].bram_pool/pooling_memory_reg | 8 K x 8(READ_FIRST)    | W |   | 8 K x 8(WRITE_FIRST)   |   | R | Port A and B     | 0      | 2      | 
+|mito_accelerator_wrapper    | max_pooling/genblk1[1].bram_pool/pooling_memory_reg | 8 K x 8(READ_FIRST)    | W |   | 8 K x 8(WRITE_FIRST)   |   | R | Port A and B     | 0      | 2      | 
+|mito_accelerator_wrapper    | max_pooling/genblk1[2].bram_pool/pooling_memory_reg | 8 K x 8(READ_FIRST)    | W |   | 8 K x 8(WRITE_FIRST)   |   | R | Port A and B     | 0      | 2      | 
+|mito_accelerator_wrapper    | max_pooling/genblk1[3].bram_pool/pooling_memory_reg | 8 K x 8(READ_FIRST)    | W |   | 8 K x 8(WRITE_FIRST)   |   | R | Port A and B     | 0      | 2      | 
+|mito_accelerator_wrapper    | max_pooling/genblk1[4].bram_pool/pooling_memory_reg | 8 K x 8(READ_FIRST)    | W |   | 8 K x 8(WRITE_FIRST)   |   | R | Port A and B     | 0      | 2      | 
+|mito_accelerator_wrapper    | max_pooling/genblk1[5].bram_pool/pooling_memory_reg | 8 K x 8(READ_FIRST)    | W |   | 8 K x 8(WRITE_FIRST)   |   | R | Port A and B     | 0      | 2      | 
+|mito_accelerator_wrapper    | max_pooling/genblk1[6].bram_pool/pooling_memory_reg | 8 K x 8(READ_FIRST)    | W |   | 8 K x 8(WRITE_FIRST)   |   | R | Port A and B     | 0      | 2      | 
+|mito_accelerator_wrapper    | max_pooling/genblk1[7].bram_pool/pooling_memory_reg | 8 K x 8(READ_FIRST)    | W |   | 8 K x 8(WRITE_FIRST)   |   | R | Port A and B     | 0      | 2      | 
+|mito_accelerator_wrapper    | max_pooling/genblk1[8].bram_pool/pooling_memory_reg | 8 K x 8(READ_FIRST)    | W |   | 8 K x 8(WRITE_FIRST)   |   | R | Port A and B     | 0      | 2      | 
+|mito_acce_topi_2/ofm_buffer | bram_ofm/ofm_memory_reg                             | 256 x 32(READ_FIRST)   | W |   | 256 x 32(WRITE_FIRST)  |   | R | Port A and B     | 1      | 0      | 
++----------------------------+-----------------------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+Note: The table above is a preliminary report that shows the Block RAMs at the current stage of the synthesis flow. Some Block RAMs may be reimplemented as non Block RAM primitives later in the synthesis flow. Multiple instantiated Block RAMs are reported only once. 
+
+DSP: Preliminary Mapping Report (see note below. The ' indicates corresponding REG is set)
++----------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name     | DSP Mapping | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++----------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|mito_controller | (A*B+1)'    | 16     | 16     | -      | -      | 16     | 0    | 0    | -    | -    | -     | 0    | 1    | 
+|mito_controller | (A*B+1)'    | 16     | 16     | -      | -      | 16     | 0    | 0    | -    | -    | -     | 0    | 1    | 
+|mito_controller | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mito_controller | (A*B)'      | 16     | 16     | -      | -      | 16     | 0    | 0    | -    | -    | -     | 1    | 0    | 
++----------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:03:09 ; elapsed = 00:03:39 . Memory (MB): peak = 2043.480 ; gain = 1187.820
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:03:21 ; elapsed = 00:03:53 . Memory (MB): peak = 2043.480 ; gain = 1187.820
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Final Mapping Report
++----------------------------+-----------------------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name                 | RTL Object                                          | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++----------------------------+-----------------------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|mito_accelerator_wrapper    | mainbuf/ifmbuf/bram_ifm/ifm_memory_reg              | 8 K x 32(READ_FIRST)   | W |   | 8 K x 32(WRITE_FIRST)  |   | R | Port A and B     | 0      | 8      | 
+|mito_accelerator_wrapper    | mainbuf/wgtbuf/bram_wgt/wgt_memory_reg              | 8 K x 32(READ_FIRST)   | W |   | 8 K x 32(WRITE_FIRST)  |   | R | Port A and B     | 0      | 8      | 
+|mito_accelerator_wrapper    | mainbuf/biasbuf/bram_bias/bias_memory_reg           | 256 x 32(READ_FIRST)   | W |   | 256 x 32(WRITE_FIRST)  |   | R | Port A and B     | 1      | 0      | 
+|mito_accelerator_wrapper    | mainbuf/quanbuf/bram_qa/quantization_memory_reg     | 256 x 24(READ_FIRST)   | W |   | 256 x 24(WRITE_FIRST)  |   | R | Port A and B     | 1      | 0      | 
+|mito_accelerator_wrapper    | max_pooling/genblk1[0].bram_pool/pooling_memory_reg | 8 K x 8(READ_FIRST)    | W |   | 8 K x 8(WRITE_FIRST)   |   | R | Port A and B     | 0      | 2      | 
+|mito_accelerator_wrapper    | max_pooling/genblk1[1].bram_pool/pooling_memory_reg | 8 K x 8(READ_FIRST)    | W |   | 8 K x 8(WRITE_FIRST)   |   | R | Port A and B     | 0      | 2      | 
+|mito_accelerator_wrapper    | max_pooling/genblk1[2].bram_pool/pooling_memory_reg | 8 K x 8(READ_FIRST)    | W |   | 8 K x 8(WRITE_FIRST)   |   | R | Port A and B     | 0      | 2      | 
+|mito_accelerator_wrapper    | max_pooling/genblk1[3].bram_pool/pooling_memory_reg | 8 K x 8(READ_FIRST)    | W |   | 8 K x 8(WRITE_FIRST)   |   | R | Port A and B     | 0      | 2      | 
+|mito_accelerator_wrapper    | max_pooling/genblk1[4].bram_pool/pooling_memory_reg | 8 K x 8(READ_FIRST)    | W |   | 8 K x 8(WRITE_FIRST)   |   | R | Port A and B     | 0      | 2      | 
+|mito_accelerator_wrapper    | max_pooling/genblk1[5].bram_pool/pooling_memory_reg | 8 K x 8(READ_FIRST)    | W |   | 8 K x 8(WRITE_FIRST)   |   | R | Port A and B     | 0      | 2      | 
+|mito_accelerator_wrapper    | max_pooling/genblk1[6].bram_pool/pooling_memory_reg | 8 K x 8(READ_FIRST)    | W |   | 8 K x 8(WRITE_FIRST)   |   | R | Port A and B     | 0      | 2      | 
+|mito_accelerator_wrapper    | max_pooling/genblk1[7].bram_pool/pooling_memory_reg | 8 K x 8(READ_FIRST)    | W |   | 8 K x 8(WRITE_FIRST)   |   | R | Port A and B     | 0      | 2      | 
+|mito_accelerator_wrapper    | max_pooling/genblk1[8].bram_pool/pooling_memory_reg | 8 K x 8(READ_FIRST)    | W |   | 8 K x 8(WRITE_FIRST)   |   | R | Port A and B     | 0      | 2      | 
+|mito_acce_topi_2/ofm_buffer | bram_ofm/ofm_memory_reg                             | 256 x 32(READ_FIRST)   | W |   | 256 x 32(WRITE_FIRST)  |   | R | Port A and B     | 1      | 0      | 
++----------------------------+-----------------------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-7052] The timing for the instance mito_accelerator_wrapper_slave_lite_v1_0_S00_AXI_inst/mito_acce_top/mainbuf/ifmbuf/bram_ifm/ifm_memory_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance mito_accelerator_wrapper_slave_lite_v1_0_S00_AXI_inst/mito_acce_top/mainbuf/ifmbuf/bram_ifm/ifm_memory_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance mito_accelerator_wrapper_slave_lite_v1_0_S00_AXI_inst/mito_acce_top/mainbuf/ifmbuf/bram_ifm/ifm_memory_reg_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance mito_accelerator_wrapper_slave_lite_v1_0_S00_AXI_inst/mito_acce_top/mainbuf/ifmbuf/bram_ifm/ifm_memory_reg_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance mito_accelerator_wrapper_slave_lite_v1_0_S00_AXI_inst/mito_acce_top/mainbuf/ifmbuf/bram_ifm/ifm_memory_reg_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance mito_accelerator_wrapper_slave_lite_v1_0_S00_AXI_inst/mito_acce_top/mainbuf/ifmbuf/bram_ifm/ifm_memory_reg_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance mito_accelerator_wrapper_slave_lite_v1_0_S00_AXI_inst/mito_acce_top/mainbuf/wgtbuf/bram_wgt/wgt_memory_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance mito_accelerator_wrapper_slave_lite_v1_0_S00_AXI_inst/mito_acce_top/mainbuf/wgtbuf/bram_wgt/wgt_memory_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance mito_accelerator_wrapper_slave_lite_v1_0_S00_AXI_inst/mito_acce_top/mainbuf/wgtbuf/bram_wgt/wgt_memory_reg_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance mito_accelerator_wrapper_slave_lite_v1_0_S00_AXI_inst/mito_acce_top/mainbuf/wgtbuf/bram_wgt/wgt_memory_reg_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance mito_accelerator_wrapper_slave_lite_v1_0_S00_AXI_inst/mito_acce_top/mainbuf/wgtbuf/bram_wgt/wgt_memory_reg_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance mito_accelerator_wrapper_slave_lite_v1_0_S00_AXI_inst/mito_acce_top/mainbuf/wgtbuf/bram_wgt/wgt_memory_reg_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance mito_accelerator_wrapper_slave_lite_v1_0_S00_AXI_inst/mito_acce_top/mainbuf/biasbuf/bram_bias/bias_memory_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance mito_accelerator_wrapper_slave_lite_v1_0_S00_AXI_inst/mito_acce_top/mainbuf/quanbuf/bram_qa/quantization_memory_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance mito_accelerator_wrapper_slave_lite_v1_0_S00_AXI_inst/mito_acce_top/max_pooling/genblk1[0].bram_pool/pooling_memory_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance mito_accelerator_wrapper_slave_lite_v1_0_S00_AXI_inst/mito_acce_top/max_pooling/genblk1[0].bram_pool/pooling_memory_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance mito_accelerator_wrapper_slave_lite_v1_0_S00_AXI_inst/mito_acce_top/max_pooling/genblk1[1].bram_pool/pooling_memory_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance mito_accelerator_wrapper_slave_lite_v1_0_S00_AXI_inst/mito_acce_top/max_pooling/genblk1[1].bram_pool/pooling_memory_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance mito_accelerator_wrapper_slave_lite_v1_0_S00_AXI_inst/mito_acce_top/max_pooling/genblk1[2].bram_pool/pooling_memory_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance mito_accelerator_wrapper_slave_lite_v1_0_S00_AXI_inst/mito_acce_top/max_pooling/genblk1[2].bram_pool/pooling_memory_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance mito_accelerator_wrapper_slave_lite_v1_0_S00_AXI_inst/mito_acce_top/max_pooling/genblk1[3].bram_pool/pooling_memory_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance mito_accelerator_wrapper_slave_lite_v1_0_S00_AXI_inst/mito_acce_top/max_pooling/genblk1[3].bram_pool/pooling_memory_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance mito_accelerator_wrapper_slave_lite_v1_0_S00_AXI_inst/mito_acce_top/max_pooling/genblk1[4].bram_pool/pooling_memory_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance mito_accelerator_wrapper_slave_lite_v1_0_S00_AXI_inst/mito_acce_top/max_pooling/genblk1[4].bram_pool/pooling_memory_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance mito_accelerator_wrapper_slave_lite_v1_0_S00_AXI_inst/mito_acce_top/max_pooling/genblk1[5].bram_pool/pooling_memory_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance mito_accelerator_wrapper_slave_lite_v1_0_S00_AXI_inst/mito_acce_top/max_pooling/genblk1[5].bram_pool/pooling_memory_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance mito_accelerator_wrapper_slave_lite_v1_0_S00_AXI_inst/mito_acce_top/max_pooling/genblk1[6].bram_pool/pooling_memory_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance mito_accelerator_wrapper_slave_lite_v1_0_S00_AXI_inst/mito_acce_top/max_pooling/genblk1[6].bram_pool/pooling_memory_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance mito_accelerator_wrapper_slave_lite_v1_0_S00_AXI_inst/mito_acce_top/max_pooling/genblk1[7].bram_pool/pooling_memory_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance mito_accelerator_wrapper_slave_lite_v1_0_S00_AXI_inst/mito_acce_top/max_pooling/genblk1[7].bram_pool/pooling_memory_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance mito_accelerator_wrapper_slave_lite_v1_0_S00_AXI_inst/mito_acce_top/max_pooling/genblk1[8].bram_pool/pooling_memory_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance mito_accelerator_wrapper_slave_lite_v1_0_S00_AXI_inst/mito_acce_top/max_pooling/genblk1[8].bram_pool/pooling_memory_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance mito_accelerator_wrapper_slave_lite_v1_0_S00_AXI_inst/mito_acce_top/ofm_buffer/bram_ofm/ofm_memory_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:03:36 ; elapsed = 00:04:09 . Memory (MB): peak = 2043.480 ; gain = 1187.820
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:03:44 ; elapsed = 00:04:19 . Memory (MB): peak = 2121.984 ; gain = 1266.324
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:03:44 ; elapsed = 00:04:19 . Memory (MB): peak = 2121.984 ; gain = 1266.324
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:03:50 ; elapsed = 00:04:26 . Memory (MB): peak = 2142.715 ; gain = 1287.055
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:03:50 ; elapsed = 00:04:26 . Memory (MB): peak = 2142.715 ; gain = 1287.055
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:03:51 ; elapsed = 00:04:28 . Memory (MB): peak = 2167.555 ; gain = 1311.895
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:03:52 ; elapsed = 00:04:28 . Memory (MB): peak = 2167.555 ; gain = 1311.895
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+DSP Final Report (the ' indicates corresponding REG is set)
++----------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name     | DSP Mapping | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++----------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|mito_controller | (A*B+1)'    | 16     | 16     | -      | -      | 16     | 0    | 0    | -    | -    | -     | 0    | 1    | 
+|mito_controller | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mito_controller | (A*B)'      | 16     | 16     | -      | -      | 16     | 0    | 0    | -    | -    | -     | 0    | 1    | 
++----------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |BUFG     |     1|
+|2     |CARRY4   |  1474|
+|3     |DSP48E1  |     3|
+|6     |LUT1     |   415|
+|7     |LUT2     |  4781|
+|8     |LUT3     |  1611|
+|9     |LUT4     |  3429|
+|10    |LUT5     |  2167|
+|11    |LUT6     |  6692|
+|12    |MUXF7    |   270|
+|13    |MUXF8    |    78|
+|14    |RAMB18E1 |     3|
+|15    |RAMB36E1 |    30|
+|16    |FDCE     | 10112|
+|17    |FDPE     |    41|
+|18    |FDRE     |  1870|
+|19    |FDSE     |     9|
+|20    |LD       |    33|
+|21    |IBUF     |    51|
+|22    |OBUF     |    41|
++------+---------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:03:52 ; elapsed = 00:04:29 . Memory (MB): peak = 2167.555 ; gain = 1311.895
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 26 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:03:32 ; elapsed = 00:04:21 . Memory (MB): peak = 2167.555 ; gain = 1209.164
+Synthesis Optimization Complete : Time (s): cpu = 00:03:52 ; elapsed = 00:04:29 . Memory (MB): peak = 2167.555 ; gain = 1311.895
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.889 . Memory (MB): peak = 2176.812 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 1891 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.011 . Memory (MB): peak = 2191.086 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 33 instances were transformed.
+  LD => LDCE: 33 instances
+
+Synth Design complete | Checksum: e49f4f27
+INFO: [Common 17-83] Releasing license: Synthesis
+131 Infos, 107 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:04:09 ; elapsed = 00:05:10 . Memory (MB): peak = 2191.086 ; gain = 1536.832
+Write ShapeDB Complete: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.100 . Memory (MB): peak = 2191.086 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'D:/Workspace/CE Project/Accelerator/mito_accelerator_wrapper/edit_mito_accelerator_wrapper_v1_0.runs/synth_1/mito_accelerator_wrapper.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file mito_accelerator_wrapper_utilization_synth.rpt -pb mito_accelerator_wrapper_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Wed Dec 25 00:32:56 2024...
